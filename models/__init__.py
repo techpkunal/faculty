@@ -1,0 +1,70 @@
+"""Shared domain model exports for Smart Academic Scheduler."""
+
+from models.division import (
+    DAY_ALIASES,
+    VALID_DAYS,
+    AcademicYear,
+    BreakPeriod,
+    CollegeConfig,
+    Department,
+    Division,
+    Semester,
+    SemesterType,
+    format_hhmm,
+    normalize_day,
+    parse_hhmm,
+)
+from models.faculty import (
+    FacultyAvailability,
+    FacultyPreference,
+    FacultyRole,
+    Lecturer,
+    LecturerWorkload,
+)
+from models.room import Room, RoomType
+from models.subject import DivisionSubjectRequirement, Subject, SubjectType
+from models.timetable import (
+    AllocationResult,
+    ConflictItem,
+    ConflictSeverity,
+    ConflictType,
+    SubjectAllocation,
+    TimeSlot,
+    TimetableEntry,
+    TimetableResult,
+    ValidationErrorItem,
+)
+
+__all__ = [
+    "VALID_DAYS",
+    "DAY_ALIASES",
+    "normalize_day",
+    "parse_hhmm",
+    "format_hhmm",
+    "SemesterType",
+    "Department",
+    "AcademicYear",
+    "Semester",
+    "Division",
+    "BreakPeriod",
+    "CollegeConfig",
+    "FacultyRole",
+    "Lecturer",
+    "FacultyPreference",
+    "FacultyAvailability",
+    "LecturerWorkload",
+    "RoomType",
+    "Room",
+    "SubjectType",
+    "Subject",
+    "DivisionSubjectRequirement",
+    "SubjectAllocation",
+    "AllocationResult",
+    "TimeSlot",
+    "TimetableEntry",
+    "TimetableResult",
+    "ConflictSeverity",
+    "ConflictType",
+    "ConflictItem",
+    "ValidationErrorItem",
+]
